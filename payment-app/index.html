@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>پرداخت بانک پاسارگاد</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="card">
+        <header>
+          <p class="eyebrow">بانک پاسارگاد / PEP</p>
+          <h1>پرداخت مبلغ ریالی</h1>
+        </header>
+
+        <form id="payment-form" novalidate>
+          <label>
+            مبلغ به ریال
+            <input id="amount" name="amount" type="number" min="1000" step="1"
+              inputmode="numeric" placeholder="100000" required />
+          </label>
+
+          <p id="error" class="error" role="alert"></p>
+          <button id="submit" type="submit" class="primary">ادامه به درگاه بانک پاسارگاد</button>
+        </form>
+
+        <p class="notice">
+          اطلاعات کارت در این برنامه وارد نمی‌شود. عملیات پرداخت در صفحه امن بانک انجام می‌شود.
+        </p>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
